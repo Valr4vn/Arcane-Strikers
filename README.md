@@ -1,4 +1,4 @@
-An action bullet hell game for BBM423 term project.
+An action bullet hell game developed with Unity for BBM423 term project.
 
 Asset References:
   - Bat, Skull, Golem: https://admurin.itch.io/enemy-galore-1
